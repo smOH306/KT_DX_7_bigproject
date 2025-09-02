@@ -1,0 +1,6 @@
+data/
+#uv
+.python-version/
+main.py/
+pyproject.toml
+README.md
